@@ -192,12 +192,12 @@
 			"alt": "Meridian blackjack table: the dealer shows an ace, the player holds 10 and 7",
 			"altCase": "Meridian blackjack game",
 			"liveTitle": "Meridian, the live app",
-			"note": "My degree’s final project, 2025. Play money only; to play, create a free account.",
+			"note": "The final project of my web development diploma, 2025. Play money only; to play, create a free account.",
 			"noteCase": "Play money only. To play, create a free account; sign-in opens in its own tab.",
 			"text": "A play-money casino whose only server is its security rules. Firestore decides what each player can read and write, and tests cover the rules.",
-			"role": "Final degree project, on my own",
+			"role": "Final diploma project, on my own",
 			"tagline": "A casino whose only server is its security rules.",
-			"roleCase": "Final project of my web development degree, on my own",
+			"roleCase": "Final project of my web development diploma, on my own",
 			"name": "Meridian"
 		}
 	},
@@ -209,7 +209,7 @@
 		"r3t": "Test against the real thing",
 		"r3d": "A real PostgreSQL for concurrency, a real browser for flows, tests for security rules.",
 		"r4t": "Read it as an attacker",
-		"r4d": "My master’s in offensive security changed how I review: every endpoint gets read the way someone breaking in would.",
+		"r4d": "My postgraduate programme in offensive security changed how I review: every endpoint gets read the way someone breaking in would.",
 		"aiTitle": "How I use AI.",
 		"ai": "I plan, design and decide; AI helps me implement, which is why my own projects move fast. Nothing merges without my review and green tests."
 	},
@@ -228,10 +228,10 @@
 		"tuLong": "Java, Python and programming fundamentals for university students, self-employed and remote."
 	},
 	"edu": {
-		"masterT": "Professional Master’s in Cybersecurity Management and Offensive Security,",
-		"dawT": "Web application development (DAW).",
+		"masterT": "Postgraduate Programme in Cybersecurity Management and Offensive Security (private institution qualification),",
+		"dawT": "Higher Technician in Web Application Development (DAW).",
 		"dawD": "Final project: Meridian, an online casino.",
-		"damT": "Multiplatform application development (DAM).",
+		"damT": "Higher Technician in Multiplatform Application Development (DAM).",
 		"damD": "Java, databases, desktop and mobile.",
 		"also": "Also",
 		"alsoD": "Spanish native, English B2 (TOEIC). Certifications from ISMS Forum, Certiport, IESE and Harvard Business Impact."
